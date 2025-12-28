@@ -7,6 +7,9 @@
 \usepackage{setspace}    % Para espaçamento
 \usepackage{lipsum}      % Texto de exemplo (remova se não precisar)
 \usepackage{graphicx}
+\usepackage{hyperref}
+
+
 
 \begin{document}
 	
@@ -30,10 +33,12 @@
 	\tableofcontents
 	\newpage
 	
+	\setcounter{chapter}{-1}
+	
 	% ----------- CONTEÚDO -----------
 	\chapter{Prefacio}
 	
-	Algumas informações úteis para entender o a organização e estrutura do livro
+	Os autores iniciam dizendo que o livro está enraizado na ideia da ciência de dados para a engenharia de dados e brincam até de serem "cientistas de dados em recuperação". Isso porque se tinha um incômodo da parte dos cientistas de dados ao terem que realizar determinadas tarefas e não conseguirem em virtude da falta de bases, tendo então que abordar práticas de coleta, limpeza e transformação de dados, o que não era abordado em suas formações e treinamentos.
 	
 	\section{O que o livro não é}
 	
@@ -41,13 +46,47 @@
 	
 	\section{Sobre o que se trata este livro}
 	
-	O livro veio para preencher lacunas em termos de conteúdos e materiais atuais na engenharia de dados. Ele demonstra como integrar diversa
+	O livro veio para preencher lacunas em termos de conteúdos e materiais atuais na engenharia de dados. Ele demonstra como integrar diversas tecnologias para atender às necessidades dos consumidores de dados downstream, como analistas, cientistas de dados e engenheiros de Machine Learning. \\
+	
+	O foco principal do livro é a abordagem em torno do ciclo de vida da engenharia de dados (geração, armazenamento, ingestão, transformação e disponibilização), além dos conceitos e principios da engenharia de dados, fazendo com que o leitor tenha os fundamentos bem consolidados \\
+	
+	É importante destacar que o livro tem uma abordagem centrada na nuvem, porém o que for visto nele também poderá ser aplicado em ambientes que não são baseados em nuvem.
+	
+	
 	
 	\section{Como ler o livro}
 	
 	É recomendado para os iniciantes (meu caso, Nicolas) que nós leiamos para absorver as ideias e depois, caso hajam termos e tecnlogias desconhecidas, pesquisemos sobre eles e refaçamos uma segunda leitura para ter um entendimento ainda mais claro. Ao final de cada capítulo também tem uma seção de "Recursos adicionais" onde temos alguns tópicos para pesquisa.
 	
-	\chapter{Capítulo 1}
+	\section{Em resumo, o que aprenderemos?}
+	
+	Ao final da leitura deste livro, a ideia é que tenhamos uma base sólida para solucionar problemas reais de engenharia de dados a partir da compreensão de:
+	
+	\begin{itemize}
+		\item Como a engenharia de dados influencia nas diversas funções, como Cientistas de Dados, Engenheiros de Software ou líder de equipe de dados, por exemplo.
+		\item Como selecionar as tecnologias e arquiteturas adequadas para o seu caso, sem se deixar levar pelo hype
+		\item Como empregar o ciclo de vida de engenharia de dados para projetar arquiteturas robustas 
+		\item As melhores práticas em cada etapa do ciclo de vida dos dados
+		\item Avaliação de problemas de engenharia de dados a partir de um conjunto abrangente de melhores práticas
+		\item Integração da governança de dados e segurança em todo o ciclo de vida da engenharia de dados
+	\end{itemize}
+	
+	\section{Visão geral das partes do livro}
+	
+	A seguir, um panorama geral de cada uma das partes do livro:
+	
+	\begin{itemize}
+		\item Parte 1 (Fundamentos e componentes essenciais da engenharia de dados): Na parte 1, começamos com o capitulo 1, onde definimos a engenharia de dados. NO capítulo 2, nós mapeamos o ciclo de vida da engenharia de dados. No capítulo 3, discutiremos sobre boa arquitetura de dados
+		\item Parte 2 (O ciclo de vida da engenharia de dados em detalhes): A parte 2 é baseada no capítulo 2. Nessa parte, abordaremos, em detalhes, cada etapa do ciclo de vida da engenharia de dados (geração, armazenamento, ingestão, transformação e disponibilização dos dados), tendo assim um capítulo para cada uma das etapas. Essa parte é o ponto central do livro
+		\item Parte 3 (Segurança, privacidade e o futuro da engenharia de dados): Na parte 3, serão abordados tópicos adicionais. No capítulo 10, por exemplo discutiremos sobre segurança e privacidade. No capítulo 11, serão abordadas algumas ideias especulativas dos autores em relação ao futuro da área.
+		
+	\end{itemize}
+	
+	OBS: No apêndice, são abordados alguns tópicos técnicos que não se encaixaram no corpo principal, como serialização e rede em nuvens, por exemplo.
+	
+	\chapter{Parte 1}
+	
+	\section{Capítulo 1 - Descrição do que é engenharia de dados}
 	
 	A engenharia de dados é um dos campos mais promissores da area de dados e tecnologia e por um bom motivo. Ela estabelece os fundamentos para analise e ciencia de dados aplicada a produção. Neste capítulo será explorado sobre o conceito de engenharia de dados, seu surgimento, evolução e habilidades necessárias para ser um engenheiro de dados e com quem eles trabalham
 	

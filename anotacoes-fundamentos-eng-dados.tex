@@ -97,7 +97,7 @@
 	Podemos definir a engenharia de dados de diversas formas e antes de apresentarmos a definição da pelo livro temos algumas definições dadas por alguns especialistas:
 	
 	\begin{itemize}
-		\item \textbf{Alex Soft, em Data Engineering and Its Main Concepts:} A engenharia de dados é um conjunto de operações com o objetivo de criar interfaces e mecanismos para o fluxo e acesso de informações. Dessa forma, os engenheiros de dados configuram e operam a infraestrutura de dados da organização, para que possa ser utilizada por analistas e cientistas de dados
+		\item \textbf{Alex Soft, em Data Engineering and Its Main Concepts:} A engenharia de dados é um conjunto de operações com o objetivo de criar interfaces e mecanismos para o acesso de informações. Dessa forma, os engenheiros de dados configuram e operam a infraestrutura de dados da organização, para que possam ser utilizados por analistas e cientistas de dados
 		\item \textbf{Jesse Anderson, em The Two Types of Data Engineering:} Defende que há dois tipos de engenharia de dados, sendo que o primeiro se concentra no uso do SQL, então o trabalho e o armazenamento primário são feitos em bancos de dados relacionais e o processamento também é feito por SQL e com o auxilio de linguagens como Java, Scala e Python. O segundo tipo de engenharia de dados é concentrada em Big Data, onde o trabalho e o armazenamento primário dos dados são feitos por meio de ferramentas de Big Data (Hadhoop, Cassandra, HBase) e o processamento é feito por meio de frameworks (MapReduce, Spark e Flink).
 		\item \textbf{Lewis Gavin, em What is Data Engineering:} A engenharia de dados envolve a movimentação, manipulação e gerenciamento dos dados 
 	\end{itemize}
@@ -122,11 +122,47 @@
 		\item Disponibilização
 	\end{itemize}
 	
-	Além dessas etapas, o ciclo de vida da engenharia de dados também incorpora alguns elementos adjacentes.
+	Além dessas etapas, o ciclo de vida da engenharia de dados também incorpora alguns elementos adjacentes. Veja a imagem abaixo
+	
+	\begin{figure}[!h]
+		\centering
+		\includegraphics[width=8cm]{imagens/p1c1-ciclo-de-vida-eng-dados}
+		
+	\end{figure}
 	
 	\section{A evolução do engenheiro de dados}
 	
+	Para se compreender o futuro da engenharia de dados, é necessário analisarmos como se deu sua evolução. 
 	
+	\subsection{Os primórdios: de 1980 a 2000, do data warehousing até a web}
+	
+	A engenharia de dados tem suas origens no data warehousing -- A prática de separar dados para a análise dos dados operacionais. Consistia basicamente em copiar dados, guardar histórico e analisar fora do sistema principal -- que remonta à década de 1970. \\
+	
+	Em seguida, na década de 1980, as empresas cresceram e passamos a ter mais sistemas (RH, financeiro, vendas, logística) e com isso cada área passava a ter seu próprio número, o que gerava problemas como "O marketing diz uma coisa, o financeiro outra e no fim a diretoria não confia em ninguém", o que fez com que surgisse o business data warehouse -- Um repositório corporativo focado em regras de negócio e visão gerencial que integrava dados de várias áreas, padronizava métricas e era muito focado em BI. \\
+	
+	Em 1989, o termo data warehouse nasce oficialmente por Bill Inmon, como uma formalização de tudo aquilo que vinha sendo feito ao longo das décadas anteriores.\\ 
+	
+	Com o amadurecimento dos bancos de dados relacionais e o desenvolvimento da linguagem de consulta estruturada (SQL), inicialmente pela IBM e posteriormente popularizada por empresas como a Oracle, tornou-se possível consultar grandes volumes de dados de forma mais eficiente. À medida que os sistemas de dados cresciam, as empresas passaram a necessitar de ferramentas especializadas para a criação de relatórios e análises, dando origem às soluções de Business Intelligence (BI). Com o objetivo de representar adequadamente a lógica de negócio nos data warehouses, Ralph Kimball e Bill Inmon desenvolveram diferentes abordagens e técnicas de modelagem de dados, que continuam sendo amplamente utilizadas até os dias atuais. \\
+	
+	
+	O data warehousing marcou o início da primeira era da análise de dados escalável, impulsionada pelo surgimento de novos bancos de dados baseados em processamento paralelo massivo (Massively Parallel Processing – MPP). Esses sistemas utilizam múltiplos processadores trabalhando simultaneamente para processar grandes volumes de dados, permitindo a execução de consultas analíticas complexas em um tempo viável. Esse avanço possibilitou atender a diferentes necessidades relacionadas ao data warehouse, consolidando funções como engenheiro de BI, desenvolvedor de ETL e engenheiro de data warehouse, que podem ser considerados precursores diretos da engenharia de dados moderna. \\
+	
+	Em meados da década de 1990, a popularização da internet deu origem a uma nova geração de empresas voltadas à web, como AOL, Yahoo e Amazon. O crescimento acelerado dessas aplicações desencadeou uma explosão no volume de dados gerados e aumentou significativamente a demanda por atividades de back-end, como servidores, bancos de dados e sistemas de armazenamento. Grande parte da infraestrutura existente na época era monolítica, custosa e fortemente limitada por modelos de licenciamento, o que dificultava a escalabilidade diante da nova realidade de dados. 
+	
+	\subsection{O início dos anos 2000: o surgimento da engenharia de dados comtemporanea}
+	
+	As empresas voltadas à web entraram em colapso nos anos 2000. Inicialmente, elas dependiam de tradicionais bancos de dados relacionais e data warehouses monoliticos da decada de 1990, o que levou seus sistemas ao limite. À medida que os sistemas enfrentavam dificuldades, foram necessárias, novamos abordagens para lidar com o crescimento do volume de dados. \\
+	
+	Junto com o crescimento exponencial dos dados, o hardware (como servidores, RAM, discos..) também se tornaram mais baratos e acessíveis, fomentando inovações que possibilitaram o processamento e o armazenamento distribuído em clusters em larga escala. Essas inovações passaram a descentralizar/desmembrar sistemas tradicionalmente monoliticos. A partir daí, se deu o inicio da era do "Big Data" \\
+	
+	Por definição, Big Data pode ser descrito como o conjunto de dados extremamente grande que pode ser processado e analisado para revelar padrões, tendencias e associações relacionados ao comportamento e interação humana. Muito se ve também o termo Big Data sendo definido pelos três Vs dos dados: Velocidade(a velocidade acelerada com que os dados são gerados), variedade(multiplas fontes e tipos de dados) e volume (a imensa quantidade de dados que são geradas constantemente) \\
+	
+	Em 2004, a Google publicou um artigo do que seria uma inovação, um novo paradigma de processamento de dados altamente escalavel conhecido como MapReduce. Esse documento da Google inspirou também engenheiros da Yahoo a desenvolver e disponibilizar o Apache Hadoop. \\
+	
+	Ao mesmo tempo, a Amazon precisava também lidar com as próprias necessidades derivadas crescentes de dados e criou várias ferramentas, como o ambientes computacionais elásticos (EC2), sistemas de armazenamento infinitamente escaláveis (S3), banco de dados NoSQL altamente escalonáveis (DynamoDB) e vários outros componentes essenciais de dados. A Amazon optou por oferecer esses serviços para uso interno e externo por meio da Amazon Web Services (AWS), tornando-se a primeira nuvem pública popular. A AWS criou um mercado de recursos altamente flexível, no qual você paga conforme o uso, por meio da virtualização e revenda de extensos conjuntos de hardwares. Você não precisa comprar o hardware para um data center, você pode simplesmente alugar processamento e armazenamento com a AWS \\
+	
+	Conforme a AWS crescia e se tornava cada vez mais lucrativa para a Amazon, surgiram novos players, como a Google com a Google Cloud e Microsoft com a Azure. A nuvem pública foi uma das inovações mais marcantes do século XXI, sendo que, juntamente às ferramentas Big Data, estabeleceram os fundamentos para o ecossistema de dados atual. A engenharia de dados atual não existiria sem essas inovações
+		
 	
 	
 

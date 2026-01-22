@@ -396,6 +396,44 @@
 	
 	É importante pontuar que esses dois tipos de engenheiro de dados podem trabalhar na mesma empresa e até mesmo ser a mesma pessoa (lembra das distinções nos tipos de trabalho que engenheiros de dados que falamos anteriormente?). Normalmente o engenheiro de dados do tipo A vem inicialmente para estabelecer uma base estrutural (visto que é necessário alguém que faça o feijão com arroz para conseguir usar os dados rapidamente como diferencial competitivo) e depois as habilidades do engenheiro tipo B são aprendidas ou contratadas conforme a necessidade da empresa
 	
+	\section{Engenheiros de dados dentro de uma organização}
+	
+	Os engenheiros de dados definitivamente não trabalham sozinhos. Dependendo de em que estiverem trabalhando, eles irão lidar tanto com profissionais não técnicos quanto com profissionais técnicos, então vamos explorar o que engenheiros de dados fazem dentro de uma organização e com quem interagem
+	
+	\subsection{Diferença entre o engenheiro de dados voltado ao público interno e externo}
+	
+	Um engenheiro de dados pode prestar seu trabalho tanto para um público interno quanto para um público externo. Isso dependerá dos casos de uso finais. \\
+	
+	\subsubsection{Engenheiro de dados voltado ao publico externo}
+	
+	Os engenheiros de dados voltado ao publico externo projeta, constrói e administra os sistemas responsáveis por coletar, armazenar e processar os dados transacionais e de eventos de aplicações como midias sociais, dispositivos IOT e plataformas de ecommerce. Ou seja, suponhamos que você faça algo no app que gere um dado, esse dado será capturado, processado e devolvido para você em tempo real. É basicamente um loop, um ciclo, assim como a imagem abaixo mostra:
+	
+	\begin{center}
+		\includegraphics[width=8cm]{imagens/p1c1-engenharia-externa}
+	\end{center}
+	
+	Um exemplo é: você termina de assistir um filme em um app, esse dado vai para a pipeline que o engenheiro construiu, ocorre um processamento e o sistema sugere um novo filme para você quase instantaneamente. \\
+	
+	
+	A engenharia de dados voltada ao publico externo traz consigo alguns desafios exclusivos e bem perigosos. O primeiro deles é que por ter milhares de pessoas usando (estamos falando de apps como o instagram, por exemplo), a carga em mecanismos de consultas é muito maior, ou seja, são muitas requisições (que muitas vezes podem ser pesadas), assim é importante que o engenheiro de dados crie "travas" para impor limites rigorosos para as consultas realizadas por usuários, afim de fazer com que o aplicativo não caia para todos os outros usuários. \\
+	
+	Outra coisa é que é preciso ser EXTREMAMENTE cuidadoso com a questão da segurança, pois muitas vezes os dados de vários clientes diferentes ficam muitas vezes na mesma tabela. O engenheiro precisa garantir que o Cliente A jamais consiga visualizar os dados do Cliente B
+	
+	
+	
+	\subsubsection{Engenheiro de dados voltado ao publico interno}
+	
+	Já um engenheiro de dados voltado ao público interno normalmente se concentra em atividades cruciais para atender às necessidades do negócio e dos stakeholders internos. Alguns exemplos incluem a criação e manutenção de pipelines de dados e data warehouses para dashboards de BI, relatórios, processos de negócios, ciência de dados e modelos de ML. Veja a imagem abaixo:
+	
+	
+	\begin{center}
+		\includegraphics[width=8cm]{imagens/p1c1-engenharia-interna}
+	\end{center}
+	
+	É importante pontuar que muitas vezes as responsabilidades voltadas ao publico interno e externo acabam se misturando. Os dados voltados a servir o público interno, muitas vezes servem de base para os dados voltados para o público externo
+	
+	\section{Engenheiros de dados e outras funções técnicas}
+	
 	
 	
 	
